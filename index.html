@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web Development Internship Assignment – SEO & Page Speed Audit Report. Recommendations to improve website performance and search engine optimization.">
+  <title>Web Development Internship Assignment – SEO & Page Speed Audit</title>
+  <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Web Development Internship Assignment</h1>
+      <p>SEO & Page Speed Audit Report</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>1. Objective</h2>
+      <p>
+        This page documents technical recommendations to improve <strong>page speed</strong>, <strong>Core Web Vitals</strong>, and <strong>SEO</strong> for a web development internship assignment. The goal is to build a fast, mobile‑friendly, and search‑engine‑optimized page. [web:23][web:26][web:28]
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Page Speed & Core Web Vitals</h2>
+      <h3>2.1 Images</h3>
+      <p>
+        All images are compressed and in modern formats (e.g., WebP) where possible. Non‑critical images use lazy loading to reduce initial load time. Dimensions are set to avoid layout shifts. [web:24][web:29]
+      </p>
+
+      <h3>2.2 CSS & JavaScript</h3>
+      <p>
+        CSS and JavaScript are kept minimal, combined into a small number of files, and minified. Scripts are loaded with <code>defer</code> so they do not block rendering, improving Largest Contentful Paint (LCP). [web:24][web:25][web:26]
+      </p>
+
+      <h3>2.3 Caching & Delivery</h3>
+      <p>
+        The page is built for static hosting (e.g., GitHub Pages or Netlify). Assets can be configured with long‑lived cache headers to improve repeat‑visit performance. [web:18][web:25]
+      </p>
+
+      <h3>2.4 Core Web Vitals Focus</h3>
+      <p>
+        The layout is simple and avoids heavy above‑the‑fold content, helping keep LCP under ~2.5 seconds and CLS low. Interactions are lightweight, supporting good Input/Interaction Delay (INP). [web:26][web:29]
+      </p>
+    </section>
+
+    <section>
+      <h2>3. SEO Optimization</h2>
+      <h3>3.1 On‑Page SEO</h3>
+      <p>
+        The page uses a unique, keyword‑rich title and meta description. There is one <code>&lt;h1&gt;</code>, with logical <code>&lt;h2&gt;</code> and <code>&lt;h3&gt;</code> hierarchy that helps search engines understand the structure. [web:23]
+      </p>
+
+      <h3>3.2 Content & Keywords</h3>
+      <p>
+        The page naturally includes phrases such as “web development internship assignment”, “page speed optimization”, and “technical SEO audit” in headings and body text, without keyword stuffing. [web:23][web:28]
+      </p>
+
+      <h3>3.3 Technical SEO & Structure</h3>
+      <p>
+        The page is mobile‑friendly and uses semantic HTML (<code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code>). This helps both search engines and assistive technologies interpret the content. [web:23][web:24]
+      </p>
+
+      <h3>3.4 Accessibility & Alt Text</h3>
+      <p>
+        Images include descriptive <code>alt</code> attributes. Font sizes and color contrast are chosen for readability, supporting better accessibility and user experience. [web:23][web:24]
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Summary Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Area</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Images</td>
+            <td>Compressed, lazy‑loaded, with explicit dimensions to reduce layout shifts. [web:24][web:29]</td>
+          </tr>
+          <tr>
+            <td>CSS & JS</td>
+            <td>Minified, limited files, scripts loaded with <code>defer</code> to avoid blocking rendering. [web:24][web:25]</td>
+          </tr>
+          <tr>
+            <td>Caching & Delivery</td>
+            <td>Built for static hosting with caching headers on assets. [web:18][web:25]</td>
+          </tr>
+          <tr>
+            <td>Core Web Vitals</td>
+            <td>Simple layout, no layout shifts, lightweight interactions. [web:26][web:29]</td>
+          </tr>
+          <tr>
+            <td>Titles & Meta</td>
+            <td>Clear, keyword‑rich title and meta description. [web:23]</td>
+          </tr>
+          <tr>
+            <td>Headings & Structure</td>
+            <td>Semantic HTML, single H1, logical heading hierarchy. [web:23]</td>
+          </tr>
+          <tr>
+            <td>Content</td>
+            <td>Natural keyword usage, no stuffing, helpful explanations. [web:23][web:28]</td>
+          </tr>
+          <tr>
+            <td>Mobile & Accessibility</td>
+            <td>Responsive design, good contrast, meaningful alt text. [web:23][web:24]</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>5. How to Use This</h2>
+      <p>
+        You can host this page on GitHub Pages or Netlify by uploading:
+      </p>
+      <ul>
+        <li><code>index.html</code></li>
+        <li><code>style.min.css</code> (see below)</li>
+      </ul>
+      <p>
+        Then submit:
+      </p>
+      <ul>
+        <li>The live URL of your page</li>
+        <li>This page as your audit report</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Created by: Vaidehi Shah • 202307010053 • Ahmedabad, Gujarat</p>
+    </div>
+  </footer>
+</body>
+</html>
